@@ -1,4 +1,4 @@
-![artfight card(https://artfight.net/~butterfly-virus)](https://i.ibb.co/chLM6TSN/tumblr-f9da496dd122fef5712d157c569bef3e-80acf8cc-2048-40.png)
+
 
 ![](https://komarev.com/ghpvc/?username=butterflyvirus&style=flat&color=8f9799&label=infected.)
 
@@ -10,7 +10,7 @@
 
 ![](https://i.ibb.co/3mWM9kfX/tumblr-a383f2affcc5886283224c52c18e1aaa-0f2ba3a0-2048-4-27.png)
 
-⠀⠀⠀⠀⠀⠀⠀usually in the *bandom* area, **near cafe**, or with friends
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀usually **near cafe**, or with friends
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀c*h *heavily* encouraged⠀⠀›⠀⠀**w2i**, usually offtab
 
